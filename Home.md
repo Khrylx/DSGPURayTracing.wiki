@@ -4,7 +4,7 @@
 1. Make sure your project schedule on your main project page is up to date with work completed so far, and well as with a revised plan of work for the coming weeks. As by this time you should have a good understanding of what is required to complete your project, I want to see a very detailed schedule for the coming weeks. I suggest breaking time down into half-week increments. Each increment should have at least one task, and for each task put a person's name on it.
 
 ### Completed Work
-Based on the CPU Ray Tracer framework in 15-662 Computer Graphics, we have implemented a GPU Ray Tracer including BVH tree traversal and all other functionality of the CPU version. The only part we have not implemented on GPU is construction of BVH tree.
+Based on the CPU Ray Tracer framework in 15-662 Computer Graphics, we have implemented a GPU Ray Tracer including BVH tree traversal and all other functionalities of the CPU version. The only part we have not implemented on GPU is construction of BVH tree.
 
 We carefully designed the structure so that it will be very easy for us to try different BVH tree traversal strategies and conduct optimization in the future.
 
