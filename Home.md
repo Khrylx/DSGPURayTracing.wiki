@@ -12,7 +12,7 @@ May 7 - May 8: Prepare for the parallelism competition.
 ### Completed Work
 Based on the CPU Ray Tracer framework in 15-662 Computer Graphics, we have implemented a GPU Ray Tracer including BVH tree traversal and all other functionalities of the CPU version. 
 
-The only part we have not implemented is construction of BVH tree on GPU. Currently our solution is to build BVH tree on CPU and then copy it to GPU. Also, now we are using naive ray traversal scheme, each thread will process a single pixel. So the SIMD utilization is low when the BVH tree is deep.
+The part we have not implemented is construction of BVH tree on GPU and advanced ray traversal scheme. Currently our solution is to build BVH tree on CPU and then copy it to GPU. Also, now we are using naive ray traversal scheme, each thread will process a single pixel. So the SIMD utilization is low when the BVH tree is deep.
 
 We carefully designed the structure so that it will be very easy for us to try different BVH tree traversal strategies and conduct optimization in the future.
 
