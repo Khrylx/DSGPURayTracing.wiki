@@ -11,7 +11,7 @@ We carefully designed the structure so that it will be very easy for us to try d
 ### Future Plan
 After talking to Prof. Kayvon after proposal, we decided to focus our work on implementing a fast GPU Ray Tracer and BVH construction rather than doing the distributed systems work.
 
-Although we have not implemented BVH tree building yet, our framework used a BVH tree built on CPU and carry out BVH traversal on GPU. It will be easy to incorporate the BVH tree construction for our framework. For next step, we will first read papers about GPU BVH tree construction and implemented it. Then we try to refine the tree construction and test out different traversal strategies to reduce divergence.
+Although we have not implemented BVH tree building yet, our framework used a BVH tree built on CPU, copied it onto GPU and carry out BVH traversal on GPU. It will be easy to incorporate the BVH tree construction for our framework. For next step, we will first read papers about GPU BVH tree construction and implemented it. Then we try to refine the tree construction and test out different traversal strategies to reduce divergence.
 
 After implementing the complete GPU Ray Tracer, if we still have time, we will try to ditribute ray tracing over multiple machines by sending different patches of image to machines.
 
