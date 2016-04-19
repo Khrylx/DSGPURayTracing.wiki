@@ -55,6 +55,7 @@ We rendered some scenes under same configuration using both our GPU Ray Tracer a
 
 ##### Rendering High Quality Image
 We rendered some high quality scenes using our GPU Ray Tracer.
+
 |Scene        |Sample    |GPU(s)|
 |:-----------:|---------:|------:|
 |CBspheres    |20000     |582.1349|
