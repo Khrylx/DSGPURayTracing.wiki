@@ -13,13 +13,16 @@ After talking to Prof. Kayvon after proposal, we decided to focus our work on im
 
 Although we have not implemented BVH tree building yet, our framework used a BVH tree built on CPU and carry out BVH traversal on GPU. It will be easy to incorporate the BVH tree construction for our framework. For next step, we will first read papers about GPU BVH tree contruction and implemented it. Then we try to refine the tree constrcution and test out different traversal strategies to reduce divergence.
 
-After implementing the complete GPU Ray Tracer, if we still have time, we will try to ditribute ray tracing overall multiple machines by sending different patches of image to machines.
+After implementing the complete GPU Ray Tracer, if we still have time, we will try to ditribute ray tracing over multiple machines by sending different patches of image to machines.
 
 
 **Goals to achieve:**
 * Building BVH tree on GPU
 * Optimize BVH traversal
-* Achieve a ?x speed up with GPU
+
+**Nice to have:**
+* Build BVH on cluster
+* Distribute Ray Tracing on cluster
 
 ### Parallelism Competition Presentation
 * Diagrams that illustrate the difference in rendering time between out GPU Ray Tracer and CPU version.
