@@ -2,8 +2,11 @@
 
 ### Schedule
 Apr 20 - Apr 27: Read paper about build BVH tree on GPU. Build BVH tree on GPU.
+
 Apr 28 - May 1: Test different tree traversal strategies.
+
 May 2 - May 6: Finish original goals if behind schedule. Try "nice-to-haves" if as scheduled.
+
 May 7 - May 8: Prepare for the parallelism competition.
 
 ### Completed Work
