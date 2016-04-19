@@ -4,14 +4,14 @@
 1. Make sure your project schedule on your main project page is up to date with work completed so far, and well as with a revised plan of work for the coming weeks. As by this time you should have a good understanding of what is required to complete your project, I want to see a very detailed schedule for the coming weeks. I suggest breaking time down into half-week increments. Each increment should have at least one task, and for each task put a person's name on it.
 
 ### Completed Work
-Based on the CPU Ray Tracer framework in 15-662 Computer Graphics, we have implemented a GPU Ray Tracer including BVH tree traversal and ray & primitive intersection. The only part we have not implemented on GPU is construction of BVH tree.
+Based on the CPU Ray Tracer framework in 15-662 Computer Graphics, we have implemented a GPU Ray Tracer including BVH tree traversal and all other functionality of the CPU version. The only part we have not implemented on GPU is construction of BVH tree.
 
 We carefully designed the structure so that it will be very easy for us to try different BVH tree traversal strategies and conduct optimization in the future.
 
 ### Future Plan
-After talking to Prof. Kayvon after proposal, we decided to focus our work on implementing a fast GPU Ray Tracer rather than doing the distributed systems work.
+After talking to Prof. Kayvon after proposal, we decided to focus our work on implementing a fast GPU Ray Tracer and BVH construction rather than doing the distributed systems work.
 
-Although we have not implemented BVH tree building yet, our framework used a BVH tree built on CPU and carry out BVH traversal on GPU. It will be easy to incorporate the BVH tree construction for our framework. For next step, we will first read papers about GPU BVH tree contruction and implemented it. Then we try to refine the tree constrcution and test out different traversal strategies to reduce divergence.
+Although we have not implemented BVH tree building yet, our framework used a BVH tree built on CPU and carry out BVH traversal on GPU. It will be easy to incorporate the BVH tree construction for our framework. For next step, we will first read papers about GPU BVH tree construction and implemented it. Then we try to refine the tree construction and test out different traversal strategies to reduce divergence.
 
 After implementing the complete GPU Ray Tracer, if we still have time, we will try to ditribute ray tracing over multiple machines by sending different patches of image to machines.
 
