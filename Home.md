@@ -1,0 +1,70 @@
+# Checkpoint
+
+### Schedule
+1. Make sure your project schedule on your main project page is up to date with work completed so far, and well as with a revised plan of work for the coming weeks. As by this time you should have a good understanding of what is required to complete your project, I want to see a very detailed schedule for the coming weeks. I suggest breaking time down into half-week increments. Each increment should have at least one task, and for each task put a person's name on it.
+
+### Completed Work
+Based on the CPU Ray Tracer framework in 15-662 Computer Graphics, we have implemented a GPU Ray Tracer including BVH tree traversal and ray & primitive intersection. The only part we have not implemented on GPU is construction of BVH tree.
+
+We carefully designed the structure so that it will be very easy for us to try different BVH tree traversal strategies and conduct optimization in the future.
+
+### Future Plan
+After talking to Prof. Kayvon after proposal, we decided to focus our work on implementing a fast GPU Ray Tracer rather than doing the distributed systems work.
+
+Although we have not implemented BVH tree building yet, our framework used a BVH tree built on CPU and carry out BVH traversal on GPU. It will be easy to incorporate the BVH tree construction for our framework. For next step, we will first read papers about GPU BVH tree contruction and implemented it. Then we try to refine the tree constrcution and test out different traversal strategies to reduce divergence.
+
+After implementing the complete GPU Ray Tracer, if we still have time, we will try to ditribute ray tracing overall multiple machines by sending different patches of image to machines.
+
+
+**Goals to achieve:**
+* Building BVH tree on GPU
+* Optimize BVH traversal
+* Achieve a ?x speed up with GPU
+
+### Parallelism Competition Presentation
+* Diagrams that illustrate the difference in rendering time between out GPU Ray Tracer and CPU version.
+
+* Render some scenes with both GPU and CPU at the competition to directly show the speed difference.
+
+* Figures to explain our GPU Ray Tracing optimization strategies.
+
+
+### Preliminary Results
+##### Comparison of Rendering Speed
+
+We rendered some scenes under same configuration using both our GPU Ray Tracer and CPU Ray Tracer and listed the rendering time below.
+
+|Scene        |Sample         |GPU(s)|CPU(s)|
+|:-----------:|----------:|----------:|---:|
+|CBspheres   |256       |7.4796    |149.6415|
+|dragon      |256       |107.2679  |232.6374|
+|CBlucy      |256       |290.6147  |222.3286|
+
+
+**CBspheres (CPU)**
+![alt text](https://github.com/Khrylx/DSGPURayTracing/blob/master/gpu_results/Screen%20Shot%20CPU%20Mon%20Apr%2018%2000:43:11%202016.png?raw=true "Logo Title Text 1")
+
+**CBspheres (GPU)**
+![alt text](https://github.com/Khrylx/DSGPURayTracing/blob/master/gpu_results/Screen%20Shot%20GPU%20Mon%20Apr%2018%2000:40:41%202016.png?raw=true "1")
+
+**dragon (CPU)**
+![alt text](https://github.com/Khrylx/DSGPURayTracing/blob/master/gpu_results/Screen%20Shot%20CPU%20Mon%20Apr%2018%2000:58:02%202016.png?raw=true "Logo Title Text 1")
+
+**dragon (GPU)**
+![alt text](https://github.com/Khrylx/DSGPURayTracing/blob/master/gpu_results/Screen%20Shot%20GPU%20Mon%20Apr%2018%2000:54:03%202016.png?raw=true "Logo Title Text 1")
+
+##### Rendering High Quality Image
+We rendered some high quality scenes using our GPU Ray Tracer.
+|Scene        |Sample    |GPU(s)|
+|:-----------:|---------:|------:|
+|CBspheres    |20000     |582.1349|
+|CBlucy       |4096      |4631.9329|
+
+**CBspheres (GPU High Quality)**
+![alt text](https://github.com/Khrylx/DSGPURayTracing/blob/master/gpu_results/Screen%20Shot%20GPU%20Mon%20Apr%2018%2001:07:45%202016.png?raw=true "Logo Title Text 1")
+
+**CBlucy (GPU High Quality)**
+![alt text](https://github.com/Khrylx/DSGPURayTracing/blob/master/gpu_results/Screen%20Shot%20GPU%20Mon%20Apr%2018%2002:25:09%202016.png?raw=true "Logo Title Text 1")
+
+### Concerns
+We have already had papers about how to build BVH tree on GPU. We want to first implement a fast BVH tree building algorithm and refine it if its quality does not meet our requirement.
