@@ -39,9 +39,11 @@ After implementing the complete GPU Ray Tracer, if we still have time, we will t
 
 
 ### Preliminary Results
+We use the same device for all our rendering below. GPU is nVidia GTX 680 and CPU is Intel Xeon W3670.
+
 ##### Comparison of Rendering Speed
 
-We rendered some scenes under same configuration using both our GPU Ray Tracer and CPU Ray Tracer and listed the rendering time below.
+We rendered some scenes under same configuration using both our GPU Ray Tracer and CPU Ray Tracer and listed the rendering time below. The max ray depth is 3 and light sample number is 1. When running on CPU, we use 8 threads.
 
 |Scene        |Sample         |GPU(s)|CPU(s)|
 |:-----------:|----------:|----------:|---:|
